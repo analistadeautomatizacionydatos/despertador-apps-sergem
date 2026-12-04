@@ -3,17 +3,7 @@ import time
 from playwright.sync_api import sync_playwright
 
 URLS_APPS = [
-    "https://auditoriasergem-b5fmsrcsmldjt297pkbcet.streamlit.app/",
-    "https://automatizacioncuentascobro-mc522jamiklvxlltpjhb8g.streamlit.app/",
-    "https://automatizacionimpresionplanillassergem-fy9nskoxzjjsuednbvwnx8.streamlit.app/",
-    "https://automatizacionsergemcanaveral-g75npuka98phcmkprnmwhp.streamlit.app/",
-    "https://bluemareappgerencial-e3kprnbqzsqbebmwpkp9lc.streamlit.app/",
-    "https://blumare-despachos-q45bu7xnguhecu4w8kdenk.streamlit.app/",
-    "https://cargamasivapagossenalmas-2ytdv638txgtfhvhvueyve.streamlit.app/",
-    "https://conexion-pagos-isp-aujjnccwxzvi4xqpmefrj2.streamlit.app/",
-    "https://facturacionautomaticasenalmas-sjk4l642b26omvzqmkn4jh.streamlit.app/",
-    "https://indicadoressergem-v8unrsuexspnaq2w42ax3p.streamlit.app/",
-    "https://repartos-mzaur5xsptkmmbaudp7kqw.streamlit.app/"
+    "https://sergem-reclutamiento-tkzof4jps2ymqqmzwrtaad.streamlit.app/"
 ]
 
 def app_cargada_en_frames(page):
