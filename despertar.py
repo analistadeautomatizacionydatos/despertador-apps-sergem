@@ -5,7 +5,8 @@ from playwright.sync_api import sync_playwright
 URLS_APPS = [
     "https://sergem-reclutamiento-tkzof4jps2ymqqmzwrtaad.streamlit.app/",
     "https://controlinventariodotacionsergem-27rwesfljdjd3c7aesbwd5.streamlit.app/",
-    "https://registropagoparqueaderosergem-7ekcgiqo94da3vmybqgmjp.streamlit.app/"
+    "https://registropagoparqueaderosergem-7ekcgiqo94da3vmybqgmjp.streamlit.app/",
+    "https://controldeoperacionsergem-uwyuheqjddbbjs8ywnbplp.streamlit.app/"
 ]
 
 def app_cargada_en_frames(page):
